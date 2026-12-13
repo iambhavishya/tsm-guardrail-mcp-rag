@@ -1,0 +1,20 @@
+[
+  {
+    "doc_id": "KE-2026-104",
+    "source_name": "ServiceNow - Known Error DB",
+    "title": "KE-2026-104: Stale Broker Cache Causes Post-Reset MFA Loop",
+    "category": "Identity & Access",
+    "workaround": "Clear AAD BrokerPlugin folder and re-authenticate in browser before opening Outlook.",
+    "permanent_fix": "Deploy updated Microsoft 365 desktop build and enforce token refresh policy.",
+    "content": "Known Error KE-2026-104 affects users whose password was rotated within the last 24 hours. Workaround: Clear AAD BrokerPlugin folder and re-authenticate in browser before opening Outlook. Permanent fix: Deploy updated Microsoft 365 desktop build and enforce token refresh policy."
+  },
+  {
+    "doc_id": "KE-2026-118",
+    "source_name": "ServiceNow - Known Error DB",
+    "title": "KE-2026-118: Non-UTF8 Vendor Names Break Finance CSV Export",
+    "category": "Finance Systems",
+    "workaround": "Sanitize non-UTF8 characters in the vendor record and export with UTF-8 encoding.",
+    "permanent_fix": "Add input validation on vendor master import pipeline to strip control/non-UTF8 characters.",
+    "content": "Known Error KE-2026-118 triggers encoding errors during expense or vendor CSV exports. Workaround: Sanitize non-UTF8 characters in the vendor record and export with UTF-8 encoding. Permanent fix: Add input validation on vendor master import pipeline to strip control/non-UTF8 characters."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "doc_id": "SP-POL-01",
+    "source_name": "SharePoint - Governance & SLAs",
+    "title": "Incident Priority Matrix (P1 to P4) and Response SLAs",
+    "category": "ITSM Policy",
+    "content": "P1 - Critical: Production outage or security incident impacting core operations or >25% users; 15-minute response SLA. P2 - High: Major degradation of a key service (such as regional VPN or ETL pipeline) with limited workaround; 1-hour response SLA. P3 - Medium: Single-user or non-critical issue with an available workaround; 4-hour response SLA. P4 - Low: Minor defect, export formatting issue, or informational request; 24-hour response SLA."
+  },
+  {
+    "doc_id": "SP-POL-02",
+    "source_name": "SharePoint - Governance & SLAs",
+    "title": "Role-Based Access Control (RBAC) & Joiner Access Policy",
+    "category": "Identity & Access",
+    "content": "All application, warehouse, and ERP permissions must follow least-privilege RBAC tied to job role and department. Standard joiner access is provisioned automatically from the HR feed; elevated or production write access requires manager and data/system owner approval."
+  },
+  {
+    "doc_id": "SP-POL-03",
+    "source_name": "SharePoint - Governance & SLAs",
+    "title": "Finance & ERP Data Change Control Policy",
+    "category": "Finance Systems",
+    "content": "Changes to vendor banking records, tax mappings, or posted ledger entries require dual sign-off and UTF-8 audit-safe exports. Emergency fixes during close periods must be logged in ITSM with a post-change verification note."
+  }
+]

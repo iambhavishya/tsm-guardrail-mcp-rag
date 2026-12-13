@@ -1,0 +1,30 @@
+[
+  {
+    "doc_id": "CONF-RB-01",
+    "source_name": "Confluence - IT Runbooks",
+    "title": "VPN Gateway Timeout & Cisco AnyConnect Error 789 Runbook",
+    "category": "Network",
+    "content": "1. Ask the user to test switching from home/public Wi-Fi to a mobile hotspot to check if ISP blocks UDP ports 500/4500. 2. Run 'ipconfig /flushdns' and clear stale network adapters on Windows. 3. Re-import the latest VPN profile from the IT Self-Service Portal. 4. If regional gateway timeouts affect multiple users, escalate to Network Operations to inspect split-tunnel routes."
+  },
+  {
+    "doc_id": "CONF-RB-02",
+    "source_name": "Confluence - IT Runbooks",
+    "title": "Outlook & Microsoft 365 MFA Authentication Loop Runbook",
+    "category": "Identity & Access",
+    "content": "1. Close Outlook and sign out of Office applications. 2. Open Windows Credential Manager and remove cached 'MicrosoftOffice16' or 'ADAL' credentials. 3. Clear '%localappdata%\\Packages\\Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy' if prompts persist. 4. If the loop continues after a password reset, ask Identity Admin to revoke active refresh tokens."
+  },
+  {
+    "doc_id": "CONF-RB-03",
+    "source_name": "Confluence - IT Runbooks",
+    "title": "Snowflake Virtual Warehouse Queuing & Concurrency Runbook",
+    "category": "Data Platform",
+    "content": "1. Inspect QUERY_HISTORY for long-running table scans, spilled partitions, or blocked locks. 2. Configure multi-cluster auto-scaling (Min: 1, Max: 3, Policy: Economy) for concurrent BI/Airflow workloads. 3. Set STATEMENT_QUEUED_TIMEOUT_IN_SECONDS so runaway jobs fail fast instead of stalling queues."
+  },
+  {
+    "doc_id": "CONF-RB-04",
+    "source_name": "Confluence - IT Runbooks",
+    "title": "Production API 503 Spike & High Latency Triage Runbook",
+    "category": "Application",
+    "content": "1. Check database connection pool saturation, read-replica lag, and upstream dependency 5xx rates. 2. Verify Kubernetes/container pod restarts and CPU/memory throttling. 3. Scale service replicas or fail over unhealthy read-replicas while keeping Core SRE incident bridge active."
+  }
+]

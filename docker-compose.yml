@@ -1,0 +1,13 @@
+services:
+  itsm-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: itsm-guardrail-app
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./chroma_kb_db:/app/chroma_kb_db
